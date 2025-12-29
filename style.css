@@ -1,0 +1,70 @@
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+        .nav-link{font-size:.9rem;}
+        .hero{
+            background:#111 url('https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Defender/10812/1696572003248/front-left-side-47.jpg') center/cover no-repeat; 
+            color:#fff;
+            position:relative;
+        }
+        .hero::after{
+            content:'';
+            position:absolute;
+            inset:0;
+            background:linear-gradient(120deg,rgba(0,0,0,.8),rgba(0,0,0,.4));
+        }
+        .hero-inner{position:relative;z-index:2;padding:4rem 0;}
+        .car-card img{height:150px;object-fit:cover;}
+        @media (max-width: 767px){
+            .hero-inner{padding:2.5rem 0;}
+        }
+
+        body{
+            background:#f5f5f5;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .cardekho-hero{
+            background:url('https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Defender/10812/1696572003248/front-left-side-47.jpg') center/cover no-repeat; /* reference style like car search sites */ 
+            min-height:220px;
+            border-radius:.75rem;
+            position:relative;
+            overflow:hidden;
+        }
+        .cardekho-hero::after{
+            content:'';
+            position:absolute;
+            inset:0;
+            background:linear-gradient(135deg, rgba(0,0,0,.7), rgba(0,0,0,.3));
+        }
+        .hero-content{
+            position:relative;
+            z-index:2;
+            color:#fff;
+            padding:2rem;
+        }
+        .brand-tag{
+            background:#ff5722;
+            color:#fff;
+            padding:.25rem .75rem;
+            border-radius:999px;
+            font-size:.8rem;
+            display:inline-block;
+            margin-bottom:.5rem;
+        }
+        .car-type-box{
+            border:1px solid #e0e0e0;
+            border-radius:.5rem;
+            padding:.75rem 1rem;
+            margin-bottom:.5rem;
+            display:flex;
+            align-items:center;
+            gap:.5rem;
+            cursor:pointer;
+            transition:.2s;
+            background:#fff;
+        }
+        .car-type-box:hover{
+            box-shadow:0 4px 12px rgba(0,0,0,.06);
+            border-color:#ff5722;
+        }
+        .car-type-box input{
+            transform:scale(1.2);
+        }
